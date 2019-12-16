@@ -2,12 +2,14 @@
 
 ## Main Structure
 The application is divided into these main modules:
+
 * System
 * Sales
 * Orders
 * Invoices
 * Admin
 * Reports
+
 
 The idea is that additional modules can be added as needed
 The application is entered via a login form that takes the user to the main landing page: index.php
