@@ -5,5 +5,14 @@ The application is divided into these main modules:
 * System
 * Sales
 * Orders
+* Invoices
 * Admin
-The idea is that additional modules can be added on demand
+* Reports
+The idea is that additional modules can be added as needed
+The application is entered via a login form that takes the user to the main landing page: index.php
+Each module has its own landing page, titled according to this scheme: <modulename>_main.php
+As of now these *_main.php - pages are located in the root folder, whereas the other files pertaining to the module is located in a sub folder of the **modules** - folder, named after the module, e.g. modules/admin, modules/system etc.
+
+Here is a quick overview of the modules
+
+### Module: System
