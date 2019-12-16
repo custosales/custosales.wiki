@@ -8,6 +8,7 @@ The application is divided into these main modules:
 * Invoices
 * Admin
 * Reports
+
 The idea is that additional modules can be added as needed
 The application is entered via a login form that takes the user to the main landing page: index.php
 Each module has its own landing page, titled according to this scheme: <modulename>_main.php
