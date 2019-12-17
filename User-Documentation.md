@@ -5,4 +5,16 @@
 The opening page will look something like this:
 ![Front Landing Page](https://custosales.com/dev/custosales/docs/images/custosales_main_landing_page.jpg)
 
-### A brief description of each widget
+## A brief description of each widget
+
+### The Sales Widget
+On the top left will be the Sales Widget, which will display links to your leads, opportunities, lost cases or whatever sales stages are defined by an administrator in the admin module, along with an item count. It will also list the name of the project they belong to in the heading, or "All projects" if a project is not selected.  
+
+### The Orders Widget
+Just below the Sales Widget is the default location of the Orders Widget. This lists the defined order stages along with a count of how many orders are in each stage. Click on an order stage to be taken to a list of all orders in that stage, e.g. all orders that have been invoiced. 
+
+
+
+
+
+
