@@ -21,7 +21,7 @@ In addition to the modules folder, the root folder contains these other folders:
 * **css** - stylesheets, also from 3rd party modules 
 * **widgets** - files for the widgets on the main landing page
 * **documents** - folders and files for user documents, profile photos etc
-* **lang** - language files in the format "en_US.php", "nb_NO.php", "nn_NO.php", "fr_FR.php" etc, i.e. "<language code>_<COUNTRY CODE>.php"
+* **lang** - language files in the format "en_US.php", "nb_NO.php", "nn_NO.php", "fr_FR.php" etc, i.e. "<language code>_<COUNTRY CODE>.php". As per now, only the norwegian language is implemented, but all key words are written as elemnts in a php array, to make for easy implementation of different languages. only one language file needs to be translated. 
 * **lib** - folders with 3rd party vendor files, like jQuery, jQuery UI and plugins for graphs, datatables etc.
 * **install** - installation files(TO DO)
 * **images** - icons and other images used by the application
@@ -29,7 +29,7 @@ In addition to the modules folder, the root folder contains these other folders:
 * **charts** - php files that create charts for reports and widgets 
 
 ## Structural improvements
-The folders classes, images, css should be moved to each module folder, like the js folder. 
+The folders classes, images, css and lang could/should be moved to each module folder, like the js folder. 
 
 ## The modules
 Here is a quick overview of the main modules:
