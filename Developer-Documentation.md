@@ -1,6 +1,4 @@
-# Developer Documentation
-
-## Main Structure
+# Main Structure
 The application is divided into these main modules:
 
 * System
