@@ -4,6 +4,7 @@
 ## Opening Page widgets
 The opening page will look something like this:
 ![Front Landing Page](https://custosales.com/dev/custosales/docs/images/custosales_main_landing_page.jpg)
+It consists of a configurable number of columns containing a configurable number of widgets.
 
 ## A brief description of each widget
 
