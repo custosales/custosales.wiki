@@ -20,4 +20,7 @@ As of now these *_main.php - pages are located in the root folder, whereas the o
 Here is a quick overview of the main modules:
 
 ### modules/system
-The system module contains functionality connected to login, data base connectivity etc. 
+The system module contains functionality connected to login, data base connectivity etc.
+
+### modules/sales
+The Sales module contains functionality concerning sales operations, like registrering a sale, converting a lead to an opportunity (changing sales stage) etc
