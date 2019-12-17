@@ -26,3 +26,4 @@ The system module contains functionality connected to login, data base connectiv
 The Sales module contains functionality concerning sales operations, like registrering a sale, converting a lead to an opportunity (changing sales stage) etc.
 
 ### modules/orders
+The Orders module
