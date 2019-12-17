@@ -5,7 +5,7 @@ For Version 1.0, the following changes will be implemented:
 
 * Remodelling of database modell to achieve normalisation (3NF), e.g. foreign keys, n to m tables etc
 * Modernisation of JavaScript and PHP
-* Upgrading of 3rd party Modules, plugin and scripts to latest stable Version. 
+* Upgrading of 3rd party Modules, plugin and scripts to latest stable versions. 
 * Better organisation of Modules file structure etc
 * English language files, possibly other languages
 * Integration with Company register (brreg.no etc) APIs
