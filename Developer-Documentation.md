@@ -46,3 +46,6 @@ The Invoices module is not yet developed
 
 ### modules/admin
 The Admin module contains functionality for creating, updating and deleting users, projects, sales stages, order stages, work places, departments, contacts, companies, etc
+
+### modules/reports 
+The Reports module is under development and Will contain different aggregations and detailed reports in tabular and graphical form, like sales per product, time unit and sales rep. 
