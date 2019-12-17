@@ -23,4 +23,6 @@ Here is a quick overview of the main modules:
 The system module contains functionality connected to login, data base connectivity etc.
 
 ### modules/sales
-The Sales module contains functionality concerning sales operations, like registrering a sale, converting a lead to an opportunity (changing sales stage) etc
+The Sales module contains functionality concerning sales operations, like registrering a sale, converting a lead to an opportunity (changing sales stage) etc.
+
+### modules/orders
