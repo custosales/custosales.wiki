@@ -41,4 +41,8 @@ The Sales module contains functionality concerning sales operations, like regist
 ### modules/orders
 The Orders module contains functionality for handling orders, like sending out an order confirmation as an email with a pdf attachment, moving an ordner through different ordner stages etc. 
 
+### modules/invoices
+The Invoices module is not yet developed
 
+### modules/admin
+The Admin module contains functionality for creating, updating and deleting users, projects, sales stages, order stages, work places, departments, contacts, companies, etc
