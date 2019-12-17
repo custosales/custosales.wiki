@@ -1,7 +1,7 @@
 # Version 1.0
 The current master branch is to be considered as the development branch for Version 1.0, which will be the first stable release of CustoSales.
 
-For Version 1.0, the following changes Will be implemented:
+For Version 1.0, the following changes will be implemented:
 
 * Remodelling of database modell to achieve normalisation (3NF), e.g. foreign keys, n to m tables etc
 * Better organisation of Modules file structure etc
