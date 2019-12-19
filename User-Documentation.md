@@ -15,7 +15,8 @@ On the top left will be the Sales Widget, which will display links to your leads
 ### The Orders Widget
 Just below the Sales Widget is the default location of the Orders Widget. This lists the defined order stages along with a count of how many orders are in each stage. Click on an order stage to be taken to a list of all orders in that stage, e.g. all orders that have been invoiced. 
 
-
+### The Callback Widget
+The Callback Widget is located top center and displays a list of links to companies to be called.
 
 
 
