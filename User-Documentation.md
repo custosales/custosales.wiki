@@ -18,6 +18,7 @@ Just below the Sales Widget is the default location of the Orders Widget. This l
 ### The Callback Widget
 The Callback Widget is located top center and displays a list of links to companies to be called.
 
-
+### The Order Value Widget
+This is located just below the Callback Widget and displays an overview of the total order value, so far this year and today. The icon for the daily sales changes as the value increases (will be configurable). 
 
 
