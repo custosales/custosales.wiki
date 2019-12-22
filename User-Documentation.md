@@ -21,4 +21,7 @@ The Callback Widget is located top center and displays a list of links to compan
 ### The Order Value Widget
 This is located just below the Callback Widget and displays an overview of the total order value, so far this year, this month, this week and today. The icon for the daily sales changes as the value increases (will be configurable). 
 
+## Graph Widgets
 
+### Orders
+This widget har drop down menues for dislaying sales volumet per year and ordet stage. IT also has an option for displaying incoming cash flow from ordets per month, which tales i to account the number og Credit days specified for each order
