@@ -24,4 +24,4 @@ This is located just below the Callback Widget and displays an overview of the t
 ## Graph Widgets
 
 ### Orders
-This widget har drop down menues for dislaying sales volumet per year and ordet stage. IT also has an option for displaying incoming cash flow from ordets per month, which tales i to account the number og Credit days specified for each order
+This widget has drop down menues for displaying sales volume per year and order stage. It also has an option for displaying incoming cash flow from orders per month, which takes into account the number of credit days specified for each order. 
