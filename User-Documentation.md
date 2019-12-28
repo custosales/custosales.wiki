@@ -1,5 +1,5 @@
 # CustoSales User Documentation
-* [Klikk here for Developer Documentation ](https://github.com/custosales/custosales/wiki/Developer-Documentation)
+* [Click here for Developer Documentation ](https://github.com/custosales/custosales/wiki/Developer-Documentation)
 
 ## Opening Page widgets
 The opening page will look something like this:
@@ -25,3 +25,6 @@ This is located just below the Callback Widget and displays an overview of the t
 
 ### Orders
 This widget has drop down menues for displaying sales volume per year and order stage. It also has an option for displaying incoming cash flow from orders per month, which takes into account the number of credit days specified for each order. 
+
+### Sales per Salesrep
+This widget presents a graph of total sales per salesrep for a given year, if the logged in user has the role of supervisor ora dministrator. If not, The graph presents the sales per product for the user. The current year is displayed by default and can be changed through a dropdown menu showing years for which there are registered sales. 
