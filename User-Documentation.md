@@ -27,4 +27,7 @@ This is located just below the Callback Widget and displays an overview of the t
 This widget has drop down menues for displaying sales volume per year and order stage. It also has an option for displaying incoming cash flow from orders per month, which takes into account the number of credit days specified for each order. 
 
 ### Sales per Salesrep
-This widget presents a graph of total sales per salesrep for a given year, if the logged in user has the role of supervisor ora dministrator. If not, The graph presents the sales per product for the user. The current year is displayed by default and can be changed through a dropdown menu showing years for which there are registered sales. 
+This widget presents a graph of total sales per salesrep for a given year, if the logged in user has the role of supervisor ora dministrator. If not, The graph presents the sales per product for the user. The current year is displayed by default and can be changed through a dropdown menu showing years for which there are registered sales.
+
+### Sales per time unit
+This widget shows total sales per year, month, week or day. Default time unit is month. 
